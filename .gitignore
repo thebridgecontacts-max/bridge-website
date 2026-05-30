@@ -2,3 +2,11 @@ node_modules/
 *.log
 asset_urls.txt
 image_urls.txt
+all_assets.txt
+all_refs.txt
+kk_assets.txt
+missing_assets.txt
+post_assets.txt
+post_missing.txt
+url_refs.txt
+mirror.sh
